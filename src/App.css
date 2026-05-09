@@ -1,0 +1,152 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.dash-mini:hover .tooltip {
+  opacity: 1;
+  transform: translate(-50%, -6px);
+}
+
+/* tooltip wrapper */
+.tooltip-wrap {
+  position: relative;
+}
+
+/* tooltip base */
+.tooltip {
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translate(-50%, 6px);
+  opacity: 0;
+  pointer-events: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  white-space: nowrap;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  z-index: 30;
+  color: #0b0b0b;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* show on hover */
+.tooltip-wrap:hover .tooltip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* color types */
+.tooltip-safe {
+  background: #3ddc97; /* green */
+}
+
+.tooltip-warning {
+  background: #ffd36a; /* yellow */
+}
+
+.tooltip-danger {
+  background: #ff6a6a; /* red */
+}
+
+.flip-card {
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-inner {
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  backface-visibility: hidden;
+  border-radius: 16px;
+}
+
+.flip-front {
+  position: relative;
+}
+
+.flip-back {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(20, 25, 35, 0.98);
+  border: 1px solid rgba(255,255,255,0.12);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+
+  transform: rotateY(180deg);
+}
+
+.range {
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.range.safe {
+  background: rgba(61, 220, 151, 0.15);
+  color: #3ddc97;
+}
+
+.range.warning {
+  background: rgba(255, 211, 106, 0.15);
+  color: #ffd36a;
+}
+
+.range.danger {
+  background: rgba(255, 106, 106, 0.15);
+  color: #ff6a6a;
+}
